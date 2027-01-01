@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+.env*
+*.pyc
+*.o
+*.exe
+*.log
+*.h5
+data/
+output/
+config.toml
+.pytest_cache/
+*.egg-info/
+.vscode/
